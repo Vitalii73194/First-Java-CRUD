@@ -2,5 +2,5 @@
 
 A simple console-based CRUD application written in Java.
 
-Vitalii Palamar 73194
-All actions were simulated by me from another account.
+Vitalii Palamar 73194.
+Task was completed using two separate GitHub accounts belonging to me.
